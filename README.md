@@ -14,8 +14,7 @@ The Universal 360 Component is a powerful Aura component that provides a dynamic
 - **Progress Bars** with dynamic color coding for KPIs
 - **Product Integration Badges** (Analytics, Commerce, Marketing, Service, etc.)
 - **Inline Flow-Based Configuration** for easy setup
-- **Light/Dark Mode Support** with customizable themes
-- **Responsive Design** that works on desktop and mobile
+
 
 ## Features
 
@@ -61,15 +60,6 @@ sf project deploy start --target-org myorg
 sf org assign permset --name Universal_360_Access --target-org myorg
 ```
 
-### Option 2: Using Unlocked Package
-
-```bash
-# Install the package (Package ID will be provided after packaging)
-sf package install --package 04t... --target-org myorg --wait 10
-
-# Assign permission set
-sf org assign permset --name Universal_360_Access --target-org myorg
-```
 
 ## Quick Start
 
@@ -157,12 +147,7 @@ Field 16: Health Score (with progress bar)
 Field 17: Renewal Probability (with progress bar)
 ```
 
-## Documentation
 
-- [Installation Guide](docs/INSTALLATION.md)
-- [Configuration Guide](docs/CONFIGURATION.md)
-- [API Reference](docs/API_REFERENCE.md)
-- [Examples](docs/EXAMPLES.md)
 
 ## Architecture
 
@@ -190,18 +175,6 @@ xdo_dc_Universal_360_Child__c (Junction)
     └── Universal_Record_Id__c → Any Salesforce Record
 ```
 
-## Contributing
-
-We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for details.
-
-## Support
-
-- **Issues**: [GitHub Issues](https://github.com/[your-org]/Universal-360-Component/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/[your-org]/Universal-360-Component/discussions)
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## Acknowledgments
 

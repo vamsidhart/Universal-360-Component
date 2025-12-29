@@ -11,16 +11,6 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
-        <field>xdo_dc_Universal_360_Child__c.xdo_dc_Universal_360_Id__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>false</editable>
-        <field>xdo_dc_Universal_360_Child__c.xdo_dc_Universal_Record_Id__c</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
         <field>xdo_dc_universal_360__c.External_ID__c</field>
         <readable>true</readable>
     </fieldPermissions>
